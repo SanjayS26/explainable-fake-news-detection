@@ -121,10 +121,12 @@ Application features include:
 - concise model-audit findings and deployment limitations;
 - cached model loading with no training performed by the application.
 
-### Application screenshot
+### Application screenshots
 
-> Screenshot placeholder — add a current application screenshot here before
-> publishing the final portfolio release.
+![Fake news prediction application](docs/images/prediction-result.png)
+
+
+![Real news prediction application](docs/images/prediction-result1.png)
 
 ## Project layout
 
