@@ -1,6 +1,6 @@
 # Explainable Fake News Detection using NLP and Machine Learning
 
-A placement-ready, end-to-end machine-learning project for classifying news as fake or real using the ISOT Fake News dataset. The project will emphasize reproducible NLP experiments, leakage-safe evaluation, shared training/inference preprocessing, and understandable model explanations.
+A End-to-end machine-learning project for classifying news as fake or real using the ISOT Fake News dataset. The project will emphasize reproducible NLP experiments, leakage-safe evaluation, shared training/inference preprocessing, and understandable model explanations.
 
 ## Current status
 
