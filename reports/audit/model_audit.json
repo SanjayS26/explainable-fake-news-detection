@@ -1,0 +1,308 @@
+{
+  "ablation_results": [
+    {
+      "accuracy": 0.9530061166641802,
+      "experiment": "title_only",
+      "f1": 0.9506501644994517,
+      "precision": 0.9478288034989066,
+      "recall": 0.9534883720930233
+    },
+    {
+      "accuracy": 0.9983589437565269,
+      "experiment": "text_only",
+      "f1": 0.9982717989002357,
+      "precision": 0.998114985862394,
+      "recall": 0.9984286612193589
+    },
+    {
+      "accuracy": 0.9986573176189766,
+      "experiment": "title_plus_text",
+      "f1": 0.9985855728429985,
+      "precision": 0.9987425337944043,
+      "recall": 0.9984286612193589
+    }
+  ],
+  "artifacts": {
+    "linear_svc_top_features": "reports/audit/linear_svc_top_features.csv",
+    "logistic_regression_top_features": "reports/audit/logistic_regression_top_features.csv",
+    "markdown_report": "reports/model_audit.md",
+    "near_duplicates": "reports/audit/near_duplicate_pairs.csv",
+    "validation_confusion_matrices": "reports/figures/audit_validation_confusion_matrices.png"
+  },
+  "classification_reports": "reports/audit/validation_classification_reports.json",
+  "cleaning_comparison": [
+    {
+      "accuracy": 0.9986573176189766,
+      "experiment": "original_title_plus_text",
+      "f1": 0.9985855728429985,
+      "precision": 0.9987425337944043,
+      "recall": 0.9984286612193589
+    },
+    {
+      "accuracy": 0.9941817096822319,
+      "experiment": "boilerplate_cleaned_title_plus_text",
+      "f1": 0.9938688885395378,
+      "precision": 0.9943378420887071,
+      "recall": 0.9934003771213074
+    }
+  ],
+  "conclusion": "Performance is reproducible within ISOT but appears primarily driven by dataset and source artifacts, not source-independent truthfulness.",
+  "exact_duplicate_summary": {
+    "cross_split_groups": 2514,
+    "cross_train_validation_groups": 1197,
+    "duplicate_groups": 5112,
+    "duplicate_rows": 10696,
+    "extra_duplicate_rows": 5584
+  },
+  "near_duplicate_summary": {
+    "exact_matches_to_training": 1225,
+    "matches_at_or_above_0_95": 64,
+    "matches_at_or_above_0_99": 47,
+    "maximum_non_exact_similarity": 1.0,
+    "method": "training-fitted word TF-IDF plus brute-force sparse cosine",
+    "near_duplicate_matches": 83,
+    "near_duplicate_same_label_matches": 83,
+    "similarity_threshold": 0.9,
+    "training_rows_compared": 31280,
+    "validation_rows_checked": 6703
+  },
+  "selected_model": "linear_svc",
+  "source_pattern_prevalence": [
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 272,
+      "pattern": "reuters_token",
+      "prevalence": 0.013631352109852661,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 0,
+      "pattern": "reuters_dateline",
+      "prevalence": 0.0,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 2,
+      "pattern": "reuters_location_dateline",
+      "prevalence": 0.00010023053021950487,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 9,
+      "pattern": "reporting_credit",
+      "prevalence": 0.00045103738598777185,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 0,
+      "pattern": "editing_credit",
+      "prevalence": 0.0,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 2718,
+      "pattern": "publisher_name",
+      "prevalence": 0.1362132905683071,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 7428,
+      "pattern": "photo_or_image_credit",
+      "prevalence": 0.37225618923524106,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 6101,
+      "pattern": "social_media_formatting",
+      "prevalence": 0.30575323243459956,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 2193,
+      "pattern": "web_boilerplate",
+      "prevalence": 0.10990277638568709,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Fake",
+      "label": 0,
+      "matches": 10307,
+      "pattern": "video_headline_format",
+      "prevalence": 0.5165380374862183,
+      "total_articles": 19954
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 17994,
+      "pattern": "reuters_token",
+      "prevalence": 0.9980586832325697,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 17888,
+      "pattern": "reuters_dateline",
+      "prevalence": 0.9921792667369238,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 8643,
+      "pattern": "reuters_location_dateline",
+      "prevalence": 0.47939430916856174,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 241,
+      "pattern": "reporting_credit",
+      "prevalence": 0.013367352598591158,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 253,
+      "pattern": "editing_credit",
+      "prevalence": 0.014032946918852958,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 17994,
+      "pattern": "publisher_name",
+      "prevalence": 0.9980586832325697,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 0,
+      "pattern": "photo_or_image_credit",
+      "prevalence": 0.0,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 2026,
+      "pattern": "social_media_formatting",
+      "prevalence": 0.11237450773753398,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 187,
+      "pattern": "web_boilerplate",
+      "prevalence": 0.010372178157413058,
+      "total_articles": 18029
+    },
+    {
+      "class_name": "Real",
+      "label": 1,
+      "matches": 882,
+      "pattern": "video_headline_format",
+      "prevalence": 0.04892118253924233,
+      "total_articles": 18029
+    }
+  ],
+  "suspicious_top_feature_matches": 59,
+  "validation_results": {
+    "linear_svc": {
+      "metrics": {
+        "accuracy": 0.9986573176189766,
+        "confusion_matrix": [
+          [
+            3517,
+            4
+          ],
+          [
+            5,
+            3177
+          ]
+        ],
+        "f1": 0.9985855728429985,
+        "precision": 0.9987425337944043,
+        "recall": 0.9984286612193589
+      }
+    },
+    "logistic_regression": {
+      "metrics": {
+        "accuracy": 0.991496344920185,
+        "confusion_matrix": [
+          [
+            3485,
+            36
+          ],
+          [
+            21,
+            3161
+          ]
+        ],
+        "f1": 0.9910644301614673,
+        "precision": 0.9887394432280263,
+        "recall": 0.9934003771213074
+      }
+    },
+    "multinomial_nb": {
+      "metrics": {
+        "accuracy": 0.9606146501566463,
+        "confusion_matrix": [
+          [
+            3398,
+            123
+          ],
+          [
+            141,
+            3041
+          ]
+        ],
+        "f1": 0.9583989914907028,
+        "precision": 0.9611251580278128,
+        "recall": 0.9556882463859208
+      }
+    }
+  },
+  "verification": {
+    "candidate_fit_rows": 31280,
+    "candidate_pipeline_steps": [
+      "tfidf",
+      "classifier"
+    ],
+    "model_sha256_after": "9603cd9d6d7f712d417746f068f2614f9dc79f149fc208638c9c625637e9a935",
+    "model_sha256_before": "9603cd9d6d7f712d417746f068f2614f9dc79f149fc208638c9c625637e9a935",
+    "model_unchanged": true,
+    "new_test_predictions_generated": 0,
+    "saved_pipeline_final_refit_rows": 37983,
+    "saved_pipeline_steps": [
+      "tfidf",
+      "classifier"
+    ],
+    "selection_used_validation_only": true,
+    "split_manifest_reproduced": true,
+    "validation_prediction_rows": 6703
+  }
+}

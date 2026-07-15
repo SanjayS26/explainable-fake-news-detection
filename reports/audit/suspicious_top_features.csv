@@ -1,0 +1,60 @@
+model,predicted_class,rank,feature,coefficient,absolute_coefficient,artifact_category
+logistic_regression,Fake,1,video,-10.091844451085548,10.091844451085548,formatting_or_media
+logistic_regression,Fake,3,read,-5.58141048106422,5.58141048106422,formatting_or_media
+logistic_regression,Fake,4,image,-5.547221605324132,5.547221605324132,formatting_or_media
+logistic_regression,Fake,5,featured image,-5.385535451115977,5.385535451115977,formatting_or_media
+logistic_regression,Fake,6,featured,-5.3522425518131715,5.3522425518131715,formatting_or_media
+logistic_regression,Fake,8,watch,-4.94321433015323,4.94321433015323,formatting_or_media
+logistic_regression,Fake,13,com,-4.1365165538497894,4.1365165538497894,formatting_or_media
+logistic_regression,Fake,17,getty images,-3.6074998410854735,3.6074998410854735,formatting_or_media
+logistic_regression,Fake,20,images,-3.312360600578532,3.312360600578532,formatting_or_media
+logistic_regression,Fake,22,twitter com,-3.134919868103892,3.134919868103892,formatting_or_media
+logistic_regression,Fake,25,pic,-3.028833585595451,3.028833585595451,formatting_or_media
+logistic_regression,Fake,27,pic twitter,-2.9771962284356848,2.9771962284356848,formatting_or_media
+logistic_regression,Fake,36,wire,-2.6545622683487187,2.6545622683487187,wire_service
+logistic_regression,Real,1,reuters,22.45139208589441,22.45139208589441,wire_service
+logistic_regression,Real,2,said,12.502999556257274,12.502999556257274,boilerplate
+logistic_regression,Real,3,washington reuters,9.177415686719488,9.177415686719488,wire_service
+logistic_regression,Real,3,washington reuters,9.177415686719488,9.177415686719488,location_or_dateline
+logistic_regression,Real,5,washington,5.067521802999901,5.067521802999901,location_or_dateline
+logistic_regression,Real,8,reuters president,4.562995367043009,4.562995367043009,wire_service
+logistic_regression,Real,15,said statement,3.4720537057199383,3.4720537057199383,boilerplate
+logistic_regression,Real,16,told reuters,3.383978027975506,3.383978027975506,wire_service
+logistic_regression,Real,21,comment,2.696569892571052,2.696569892571052,formatting_or_media
+logistic_regression,Real,23,london,2.6255129086164977,2.6255129086164977,location_or_dateline
+logistic_regression,Real,24,reporters,2.6096292591936963,2.6096292591936963,boilerplate
+logistic_regression,Real,25,york reuters,2.58724081485341,2.58724081485341,wire_service
+logistic_regression,Real,25,york reuters,2.58724081485341,2.58724081485341,location_or_dateline
+logistic_regression,Real,28,statement,2.51486571795914,2.51486571795914,boilerplate
+logistic_regression,Real,29,told reporters,2.505122693568967,2.505122693568967,boilerplate
+logistic_regression,Real,30,said thursday,2.4612221778706087,2.4612221778706087,boilerplate
+logistic_regression,Real,32,trump said,2.4004608835856227,2.4004608835856227,boilerplate
+linear_svc,Fake,1,video,-3.772272699990085,3.772272699990085,formatting_or_media
+linear_svc,Fake,2,read,-3.3849315634519908,3.3849315634519908,formatting_or_media
+linear_svc,Fake,4,featured image,-2.599514515441375,2.599514515441375,formatting_or_media
+linear_svc,Fake,5,image,-2.4943211857219154,2.4943211857219154,formatting_or_media
+linear_svc,Fake,6,featured,-2.453120965042637,2.453120965042637,formatting_or_media
+linear_svc,Fake,14,watch,-1.9198121564637884,1.9198121564637884,formatting_or_media
+linear_svc,Fake,18,getty images,-1.6273562960961039,1.6273562960961039,formatting_or_media
+linear_svc,Fake,19,com,-1.6261898118586604,1.6261898118586604,formatting_or_media
+linear_svc,Fake,24,reportedly,-1.3688404098353484,1.3688404098353484,boilerplate
+linear_svc,Fake,25,breitbart,-1.3291976961374745,1.3291976961374745,publisher
+linear_svc,Fake,29,images,-1.274278705913434,1.274278705913434,formatting_or_media
+linear_svc,Fake,39,century wire,-1.1595446466768107,1.1595446466768107,wire_service
+linear_svc,Fake,39,century wire,-1.1595446466768107,1.1595446466768107,publisher
+linear_svc,Real,1,reuters,14.76427451380318,14.76427451380318,wire_service
+linear_svc,Real,2,said,5.029063142173055,5.029063142173055,boilerplate
+linear_svc,Real,3,washington reuters,4.854029761823781,4.854029761823781,wire_service
+linear_svc,Real,3,washington reuters,4.854029761823781,4.854029761823781,location_or_dateline
+linear_svc,Real,5,reuters president,2.503614134270277,2.503614134270277,wire_service
+linear_svc,Real,6,york reuters,1.8581989346349352,1.8581989346349352,wire_service
+linear_svc,Real,6,york reuters,1.8581989346349352,1.8581989346349352,location_or_dateline
+linear_svc,Real,11,washington,1.683524598370651,1.683524598370651,location_or_dateline
+linear_svc,Real,15,london reuters,1.3705956741458032,1.3705956741458032,wire_service
+linear_svc,Real,15,london reuters,1.3705956741458032,1.3705956741458032,location_or_dateline
+linear_svc,Real,16,said statement,1.3588734134762366,1.3588734134762366,boilerplate
+linear_svc,Real,18,london,1.2997085177997587,1.2997085177997587,location_or_dateline
+linear_svc,Real,25,reuters republican,1.0971361444652983,1.0971361444652983,wire_service
+linear_svc,Real,27,said trump,1.082449111418445,1.082449111418445,boilerplate
+linear_svc,Real,31,comment,1.0225344956097613,1.0225344956097613,formatting_or_media
+linear_svc,Real,40,said thursday,0.9045217561719243,0.9045217561719243,boilerplate

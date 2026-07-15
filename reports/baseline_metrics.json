@@ -1,0 +1,185 @@
+{
+  "artifacts": {
+    "pipeline": "models/fake_news_pipeline.joblib",
+    "split_manifest": "reports/baseline_split_manifest.csv",
+    "test_confusion_matrix": "reports/figures/test_confusion_matrix.png"
+  },
+  "dataset_fingerprint_sha256": "17399acfb04e72f4783958a10363e1647ee776d326dfe750508f34d7423fc5e3",
+  "excluded_features": [
+    "date",
+    "subject",
+    "source_dataset",
+    "raw_file_identity"
+  ],
+  "feature": "content",
+  "final_refit_rows": 37983,
+  "positive_class": {
+    "label": 1,
+    "name": "real"
+  },
+  "random_state": 42,
+  "selected_model": "linear_svc",
+  "selection_metric": "validation_f1",
+  "split_ratios": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  },
+  "split_summary": {
+    "test": {
+      "class_distribution": {
+        "0": 3522,
+        "1": 3182
+      },
+      "rows": 6704
+    },
+    "train": {
+      "class_distribution": {
+        "0": 16433,
+        "1": 14847
+      },
+      "rows": 31280
+    },
+    "validation": {
+      "class_distribution": {
+        "0": 3521,
+        "1": 3182
+      },
+      "rows": 6703
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.9986575178997613,
+    "confusion_matrix": [
+      [
+        3518,
+        4
+      ],
+      [
+        5,
+        3177
+      ]
+    ],
+    "f1": 0.9985855728429985,
+    "precision": 0.9987425337944043,
+    "recall": 0.9984286612193589
+  },
+  "validation_results": {
+    "linear_svc": {
+      "configuration": {
+        "classifier": {
+          "C": 1.0,
+          "dual": "auto",
+          "random_state": 42,
+          "type": "LinearSVC"
+        },
+        "tfidf": {
+          "lowercase": true,
+          "max_df": 0.95,
+          "max_features": 75000,
+          "min_df": 2,
+          "ngram_range": [
+            1,
+            2
+          ],
+          "stop_words": "english",
+          "strip_accents": "unicode",
+          "sublinear_tf": true
+        }
+      },
+      "metrics": {
+        "accuracy": 0.9986573176189766,
+        "confusion_matrix": [
+          [
+            3517,
+            4
+          ],
+          [
+            5,
+            3177
+          ]
+        ],
+        "f1": 0.9985855728429985,
+        "precision": 0.9987425337944043,
+        "recall": 0.9984286612193589
+      }
+    },
+    "logistic_regression": {
+      "configuration": {
+        "classifier": {
+          "C": 1.0,
+          "max_iter": 1000,
+          "random_state": 42,
+          "solver": "liblinear",
+          "type": "LogisticRegression"
+        },
+        "tfidf": {
+          "lowercase": true,
+          "max_df": 0.95,
+          "max_features": 75000,
+          "min_df": 2,
+          "ngram_range": [
+            1,
+            2
+          ],
+          "stop_words": "english",
+          "strip_accents": "unicode",
+          "sublinear_tf": true
+        }
+      },
+      "metrics": {
+        "accuracy": 0.991496344920185,
+        "confusion_matrix": [
+          [
+            3485,
+            36
+          ],
+          [
+            21,
+            3161
+          ]
+        ],
+        "f1": 0.9910644301614673,
+        "precision": 0.9887394432280263,
+        "recall": 0.9934003771213074
+      }
+    },
+    "multinomial_nb": {
+      "configuration": {
+        "classifier": {
+          "alpha": 0.5,
+          "type": "MultinomialNB"
+        },
+        "tfidf": {
+          "lowercase": true,
+          "max_df": 0.95,
+          "max_features": 75000,
+          "min_df": 2,
+          "ngram_range": [
+            1,
+            2
+          ],
+          "stop_words": "english",
+          "strip_accents": "unicode",
+          "sublinear_tf": true
+        }
+      },
+      "metrics": {
+        "accuracy": 0.9606146501566463,
+        "confusion_matrix": [
+          [
+            3398,
+            123
+          ],
+          [
+            141,
+            3041
+          ]
+        ],
+        "f1": 0.9583989914907028,
+        "precision": 0.9611251580278128,
+        "recall": 0.9556882463859208
+      }
+    }
+  }
+}

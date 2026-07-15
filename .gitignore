@@ -1,0 +1,54 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.runtime/
+
+# Packaging and coverage artifacts
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datasets: keep source data local and never commit generated data
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained pipelines and generated report figures
+models/*
+!models/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+
+# Logs and local environment variables
+*.log
+.env
+.env.*
+!.env.example
+
+# Local agent metadata
+.agents/
+.codex/
+
+# Large generated split manifests
+reports/baseline_split_manifest.csv
+reports/corrected/*_split_manifest.csv
